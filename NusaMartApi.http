@@ -1,0 +1,11 @@
+@NusaMartApi_HostAddress = http://localhost:5177
+
+GET {{NusaMartApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{NusaMartApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
